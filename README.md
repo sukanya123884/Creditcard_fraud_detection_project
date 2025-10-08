@@ -54,4 +54,4 @@ This project demonstrates how **machine learning** can be effectively applied in
 ---
 
 ✍️ **Author:** [Sukanya Das]
-👥 **Note:** This was a **group project**. I contributed to the **SQL part** of the implementation. 
+👥 **Note:** This was a **group project**.
